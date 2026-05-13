@@ -1,6 +1,6 @@
 {
   "name": "@vivliostyle/jsdom",
-  "version": "25.0.1-vivliostyle-cli.1",
+  "version": "25.0.1-vivliostyle-cli.2",
   "publishConfig": {
     "access": "public"
   },
